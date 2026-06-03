@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<title>::Nursery::</title>
+		<script src="/static/lib/jquery/jquery.min.js"></script>
+		<!-- <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> -->
+		
+		<link rel="stylesheet" href="/static/lib/bootstrap3.3.1/bootstrap.min.css">
+		<!-- <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css"> -->
+		<link rel="stylesheet" href="/static/lib/dataTables.bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/tabs.css">
+		<link rel="stylesheet" href="/static/lib/bootstrap-select-1.12.2/dist/css/bootstrap-select.css">
+		<link rel="stylesheet" href="/static/lib/bootstrap-select-2/select2.min.css">
+		<link rel="stylesheet" href="/static/lib/bootstrap-validator/bootstrapValidator.min.css">
+
+		<link href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css" rel="stylesheet">
+		
+		<link rel="stylesheet" href="/static/css/jquery-gmaps-latlon-picker.css">
+		<!-- <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script> -->
+		<script src="/static/lib/bootstrap3.3.1/bootstrap.min.js"></script>
+		
+		<script src="/static/lib/jquery.dataTables.min.js"></script>
+		<script src="/static/lib/dataTables.bootstrap.min.js"></script>
+		<script src="/static/lib/sweetalert.min.js"></script>
+		<script src="/static/lib/jquery.maskedinput.min.js"></script>
+		<script src="/static/lib/bootstrap-select-1.12.2/dist/js/bootstrap-select.js"></script>
+		<script src="/static/lib/bootstrap-select-2/select2.min.js"></script>
+		<script src="/static/lib/bootstrap-validator/bootstrapValidator.min.js"></script>
+		<script src="//oss.maxcdn.com/momentjs/2.8.2/moment.min.js"></script>
+		<script src="/static/angular/angular.min.js"></script>
+		<script src="/static/angular/angular-ui-router.min.js"></script>
+		<script src="/static/lib/jquery-gmaps-latlon-picker.js"></script>
+		
+		<script src="/static/angular/angular-animate.js"></script>
+		<script src="/static/angular/angular-route.js"></script>
+		<script src="/static/js/app.js"></script>
+		<script src="/static/js/controller.js"></script>
+		<script src="/static/js/services.js"></script>
+		<script src="/static/js/directives.js"></script>
+		
+		<style>
+			
+			.navbar-inverse {
+				background-color: #184277;
+				border-color: #080808;
+			}
+
+			.chat{
+				list-style: none;
+				margin: 0;
+				padding: 0;
+			}
+
+			.chat li{
+				margin-bottom: 10px;
+				padding-bottom: 5px;
+				border-bottom: 1px dotted #B3A9A9;
+			}
+
+			.chat li.left .chat-body{
+				margin-left: 60px;
+			}
+
+			.chat li.right .chat-body{
+				margin-right: 60px;
+			}
+
+
+			.chat li .chat-body p{
+				margin: 0;
+				color: #777777;
+			}
+
+			.panel .slidedown .glyphicon, .chat .glyphicon{
+				margin-right: 5px;
+			}
+
+			.panel-body{
+				overflow-y: scroll;
+				height: 250px;
+			}
+
+			::-webkit-scrollbar-track
+			{
+				-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+				background-color: #F5F5F5;
+			}
+
+			::-webkit-scrollbar
+			{
+				width: 12px;
+				background-color: #F5F5F5;
+			}
+
+			::-webkit-scrollbar-thumb
+			{
+				-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+				background-color: #555;
+			}
+			.camcontent{
+            display: block;
+            position: relative;
+            overflow: hidden;
+            height: 480px;
+            margin: auto;
+        }
+        .cambuttons button {
+            border-radius: 15px;
+            font-size: 18px;
+        }
+        .cambuttons button:hover {
+            cursor: pointer;
+            border-radius: 15px;
+            background: #00dd00 ;    /* green */
+        }
+		.panel-default>.panel-heading {
+			color: #fff;
+			background-color: #0e2d73;
+			border-color: #11268c;
+		}
+		</style>
+		
+	</head>
+	<body  ng-app="RootApp" ng-controller="loginCtrl" style="background-color: #017301 !important;background-image: url(static/img/login-page.jpg);background-size: cover;background-repeat: no-repeat;">
+		
+		<!-- <div class="container" style="min-width:100%">
+			<div class="row" style="    margin-top: 20%">
+				
+				<div class="col-lg-12 col-md-12 col-sm-12">
+					<div class="row vertical-offset-100">
+						<div class="col-md-4 col-md-offset-4 col-sm-12">
+							<div class="panel panel-default" style="background-color: unset;">
+								  <div class="panel-heading" style="background-color: #184e9e63;">
+									<center><h3 class="panel-title">Please Login </h3></center>
+								 </div>
+								  <div class="panel-body" style="overflow-y: hidden;background-color: #0e731182;">
+									  <center><h4 style="color:white"><%=status_message%></center> </h4>
+									<form  action="/admin/login" method="post" accept-charset="UTF-8"  role="form" style="color: white;">
+									<fieldset>
+										  <div class="form-group">
+										 User Name <input class="form-control" placeholder="User Name" name="userName" type="text">
+										</div>
+										<div class="form-group">
+										 Password <input class="form-control" placeholder="Password" name="password" type="password" value="">
+										</div>
+										
+										
+									</fieldset>
+										<div class="row" style="margin-top:10px;">
+											<div class="col-md-12 text-center">
+													<input class="btn btn-primary btn-small " type="submit" value="Login">
+											</div>
+										</div>
+									  </form>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div> -->
+		<div class="login-reg-panel"  >
+			
+									
+			<!-- <div class="register-info-box">
+				<div class="card" style="width: 18rem;">
+					<img src="/admin/file/{{encodeURIComponent(logo)}}/download" alt="...." style="width: 100px;
+					height: 100px;
+					margin: -10px;
+					margin-top: 1px;margin-left: 38px;"  >
+				<div class="card text-center" style="margin-top: 20px;">
+				<div class="card-header" style="color:white">
+				  SRI SATYANARAYANA
+				</div>
+				<div class="card-body">
+				  <h5 class="card-title" style="color:white">NARSURY</h5>
+				  <p class="card-text" style="color:white">Suppliers of Fruits, Flowers Plants , KADIYAPULANKA - 533126,RAJAMUNDRY EG Dist,(Ap) PH :9393911188, 9440179027 , 9985847788</p>
+
+				</div>
+			  </div>
+			</div>
+			</div> -->
+								
+			<div class="white-panel">
+				<div class="login-show">
+					
+					<form action="/admin/login" method="post" accept-charset="UTF-8"  role="form" style="color: white;">
+						<fieldset style="border: 0px solid #c0c0c0;">
+							<h2 style="color: black;">LOGIN</h2>
+							  <div class="form-group">
+								<input class="form-control" placeholder="User Name" name="userName" type="text">
+							</div>
+							<div class="form-group">
+							  <input class="form-control" placeholder="Password" name="password" type="password" value="">
+							</div>
+							
+							
+						</fieldset>
+							
+									
+										<input class="button" type="submit" value="Login" style="max-width: 150px;
+										width: 100%;
+										background: #01a001;
+										color: #f9f9f9;
+										border: none;
+										padding: 10px;
+										text-transform: uppercase;
+										border-radius: 2px;
+										float: right;
+										cursor: pointer;">
+						<!-- <a href="">Forgot password?</a> -->
+							
+						  </form>
+	
+	</div>
+	
+	</div>
+	</div>  
+		 <style>
+			 	@import url('https://fonts.googleapis.com/css?family=Mukta');
+body{
+font-family: 'Mukta', sans-serif;
+height:100vh;
+min-height:450px;
+background-image: url(http://www.planwallpaper.com/static/images/Free-Wallpaper-Nature-Scenes.jpg);
+background-repeat: no-repeat;
+background-size:cover;
+background-position:center;
+position:relative;
+overflow-y: hidden;
+}
+a{
+text-decoration:none;
+color:#444444;
+}
+.login-reg-panel{
+position: relative;
+top: 50%;
+transform: translateY(-50%);
+text-align:center;
+width:70%;
+right:0;left:0;
+margin:auto;
+height:400px;
+/* background-color: #01cc0182 !important;
+ */
+}
+.white-panel{
+	box-shadow: none;
+/* background-color: rgba(255,255, 255, 1); */
+height:300px;
+position:absolute;
+top:-165px;
+width:50%;
+right:calc(34% - 50px);
+transition:.3s ease-in-out;
+z-index:0;
+}
+.login-reg-panel input[type="radio"]{
+position:relative;
+display:none;
+}
+.login-reg-panel{
+color:#B8B8B8;
+}
+.login-reg-panel #label-login, 
+.login-reg-panel #label-register{
+border:1px solid #9E9E9E;
+padding:5px 5px;
+width:150px;
+display:block;
+text-align:center;
+border-radius:10px;
+cursor:pointer;
+font-weight: 600;
+font-size: 18px;
+}
+.login-info-box{
+width:30%;
+padding:0 50px;
+top:20%;
+left:0;
+position:absolute;
+text-align:left;
+}
+.register-info-box{
+width:30%;
+padding:0 50px;
+top:20%;
+right:0;
+position:absolute;
+text-align:left;
+
+}
+.right-log{right:50px !important;}
+
+.login-show, 
+.register-show{
+/* margin-top: 10%; */
+z-index: 1;
+transition:0.3s ease-in-out;
+color:#242424;
+text-align:left;
+padding:50px;
+}
+.show-log-panel{
+display:block;
+opacity:0.9;
+}
+.login-show input[type="text"], .login-show input[type="password"]{
+width: 100%;
+display: block;
+margin:20px 0;
+padding: 15px;
+border: 1px solid #b5b5b5;
+outline: none;
+}
+.login-show input[type="button"] {
+max-width: 150px;
+width: 100%;
+background: #444444;
+color: #f9f9f9;
+border: none;
+padding: 10px;
+text-transform: uppercase;
+border-radius: 2px;
+float:right;
+cursor:pointer;
+}
+.login-show a{
+display:inline-block;
+padding:10px 0;
+}
+
+.register-show input[type="text"], .register-show input[type="password"]{
+width: 100%;
+display: block;
+margin:20px 0;
+padding: 15px;
+border: 1px solid #b5b5b5;
+outline: none;
+}
+.register-show input[type="button"] {
+max-width: 150px;
+width: 100%;
+background: #444444;
+color: #f9f9f9;
+border: none;
+padding: 10px;
+text-transform: uppercase;
+border-radius: 2px;
+float:right;
+cursor:pointer;
+}
+.credit {
+position:absolute;
+bottom:10px;
+left:10px;
+color: #3B3B25;
+margin: 0;
+padding: 0;
+font-family: Arial,sans-serif;
+text-transform: uppercase;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 1px;
+z-index: 99;
+}
+a{
+text-decoration:none;
+color:#2c7715;
+}
+        
+    </style>
+		<script>
+			var status = '<%=status_message%>';
+			if(status=="loginfail"){
+
+			}
+		</script>
+	</body>
+</html>

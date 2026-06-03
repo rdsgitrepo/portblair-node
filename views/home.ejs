@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en" >
+	<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+			<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>::Nursery::</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="/static/plugins/fontawesome-free/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<!-- Ionicons -->
+<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+<!-- Tempusdominus Bbootstrap 4 -->
+<link rel="stylesheet" href="/static/plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+<!-- iCheck -->
+<link rel="stylesheet" href="/static/plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+<!-- JQVMap -->
+<link rel="stylesheet" href="/static/plugins/jqvmap/jqvmap.min.css">
+<!-- Theme style -->
+<link rel="stylesheet" href="/static/dist/css/adminlte.min.css">
+<!-- overlayScrollbars -->
+<link rel="stylesheet" href="/static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+<!-- Daterange picker -->
+<link rel="stylesheet" href="/static/plugins/daterangepicker/daterangepicker.css">
+<!-- summernote -->
+<link rel="stylesheet" href="/static/plugins/summernote/summernote-bs4.css">
+<!-- Google Font: Source Sans Pro -->
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+<!-- jQuery -->
+<script src="/static/plugins/jquery/jquery.min.js"></script>
+<!-- jQuery UI 1.11.4 -->
+<script src="/static/plugins/jquery-ui/jquery-ui.min.js"></script>
+<!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+<script>
+$.widget.bridge('uibutton', $.ui.button)
+</script>
+<!-- Bootstrap 4 -->
+<script src="/static/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<!-- ChartJS -->
+<script src="/static/plugins/chart.js/Chart.min.js"></script>
+<!-- Sparkline -->
+<script src="plugins/sparklines/sparkline.js"></script>
+<!-- JQVMap -->
+<script src="/static/plugins/jqvmap/jquery.vmap.min.js"></script>
+<script src="/static/plugins/jqvmap/maps/jquery.vmap.usa.js"></script>
+<!-- jQuery Knob Chart -->
+<script src="/static/plugins/jquery-knob/jquery.knob.min.js"></script>
+<!-- daterangepicker -->
+<script src="/static/plugins/moment/moment.min.js"></script>
+<script src="/static/plugins/daterangepicker/daterangepicker.js"></script>
+<!-- Tempusdominus Bootstrap 4 -->
+<script src="/static/plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+<!-- Summernote -->
+<script src="/static/plugins/summernote/summernote-bs4.min.js"></script>
+<!-- overlayScrollbars -->
+<script src="/static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+<!-- AdminLTE App -->
+<script src="/static/dist/js/adminlte.js"></script>
+<!-- AdminLTE dashboard demo (This is only for demo purposes) -->
+<script src="/static/dist/js/pages/dashboard.js"></script>
+<!-- AdminLTE for demo purposes -->
+<script src="/static/dist/js/demo.js"></script>
+
+		<script type="text/javascript" src="/static/mdb/js/jquery-3.4.1.min.js"></script>
+		<!-- Bootstrap tooltips -->
+		<script type="text/javascript" src="/static/mdb/js/popper.min.js"></script>
+		<!-- Bootstrap core JavaScript -->
+		<script type="text/javascript" src="/static/mdb/js/bootstrap.min.js"></script>
+		<!-- MDB core JavaScript -->
+		<script type="text/javascript" src="/static/mdb/js/mdb.min.js"></script>
+
+		
+		
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+		<!-- Bootstrap core CSS -->
+		<link href="/static/mdb/css/bootstrap.min.css" rel="stylesheet">
+		<!-- Material Design Bootstrap -->
+		<link href="/static/mdb/css/mdb.min.css" rel="stylesheet">
+		<link href="/static/mdb/css/addons/datatables.min.css" rel="stylesheet">
+		<!-- Your custom styles (optional) -->
+		<link href="/static/mdb/css/style.css" rel="stylesheet">
+		
+		<link rel="stylesheet" href="/static/datepicker/css/datepicker.css">
+		<script src="/static/datepicker/js/bootstrap-datepicker.js"></script>
+
+		<link rel="stylesheet" href="/static/timepicker/tpicker.css">
+		<script src="/static/timepicker/tpicker.js"></script>
+
+
+		
+		<script src="//oss.maxcdn.com/momentjs/2.8.2/moment.min.js"></script>
+		<script src="/static/angular/angular.min.js"></script>
+		<script src="/static/angular/angular-ui-router.min.js"></script>
+		<script src="/static/lib/jquery-gmaps-latlon-picker.js"></script>
+		
+		<script src="https://cdn.jsdelivr.net/npm/sweetalert2@8"></script>
+
+		<script src="/static/angular/angular-animate.js"></script>
+		<script src="/static/angular/angular-route.js"></script>
+
+		<script type="text/javascript" src="/static/mdb/js/addons/datatables.min.js"></script>
+		<script type="text/javascript" src="https://www.google.com/jsapi">
+		</script>
+		<script>
+			google.load("elements", "1", {
+				packages: "transliteration"
+			});
+			$(document).on("click",".nav-item",function(){
+				$(".nav-item").removeClass("active");
+				$(this).addClass("active");
+			})
+		</script>
+		<script src="https://d3js.org/d3.v2.min.js"></script>
+<!-- Including the fusioncharts core library -->
+<script type="text/javascript" src="https://cdn.fusioncharts.com/fusioncharts/latest/fusioncharts.js"></script>
+<!-- Including the angularjs-fusioncharts directive-->
+<script type="text/javascript" src="https://unpkg.com/angularjs-fusioncharts@4.0.1/dist/angular-fusioncharts.js"></script>
+<!-- Including the fusion theme -->
+<script type="text/javascript" src="https://cdn.fusioncharts.com/fusioncharts/latest/themes/fusioncharts.theme.fusion.js"></script>
+
+		<link href="https://cdn.datatables.net/buttons/1.6.2/css/buttons.dataTables.min.css">
+		<script src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.print.min.js"></script>
+		<script src="https://cdn.datatables.net/buttons/1.6.2/js/dataTables.buttons.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/pdfmake.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/vfs_fonts.js"></script>
+		<script src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.html5.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-beta.1/dist/css/select2.min.css" rel="stylesheet" />
+		<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-beta.1/dist/js/select2.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		<script src="/static/js/controller.js"></script>
+		<script src="/static/js/services.js"></script>
+    <script src="/static/js/directives.js"></script>
+    
+	</head>
+	<body  ng-app="RootApp" ng-controller="loginCtrl" class="hold-transition sidebar-mini layout-fixed" style="background-color: white !important;background-image: url(assets/Banner2.png);background-size: cover;background-repeat: no-repeat;background-attachment: fixed;">
+		<!--Navbar -->
+		<div ng-controller="HeaderController" class="wrapper">
+  <nav class="main-header navbar navbar-expand navbar-white navbar-light fixed-top">
+    <!-- Left navbar links -->
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" data-widget="pushmenu"  role="button"><i class="fas fa-bars"></i></a>
+      </li>
+      <li class="nav-item d-none d-sm-inline-block">
+        <a href="#" class="nav-link">Home</a>
+      </li>
+    </ul>
+
+   
+  </nav>
+      <!-- <div ng-show="user_type=='Admin'"> -->
+      <aside class="main-sidebar sidebar-dark-success elevation-4" style="background: #00b349;">
+      <!--  <a href="#" class="brand-link">
+           <img src="/static/dist/img/AdminLTELogo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3"
+               style="opacity: .8"> 
+               <img src="/admin/file/{{encodeURIComponent(logo)}}/download" alt="AdminLTE Logo" class="brand-image  elevation-3"
+               style="opacity: .8">
+          <span class="brand-text font-weight-light" style="color:white;font-weight: 600;">Nursery Management<br/> System</span>
+        </a> -->
+        <div class="sidebar">
+          <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+            <div class="image">
+              <!-- <img src="/static/dist/img/user2-160x160.jpg" class="img-circle elevation-2" alt="User Image"> -->
+              <img src="/static/img/LOGO.jpg" class="img-circle elevation-2" alt="User Image" style="border-radius: 0px;">
+            </div>
+            <div class="info">
+              <a href="#" class="d-block" style="color:white;font-weight: 600;">Gangumalla Nursery</a>
+            </div>
+          </div>
+    
+          <!-- Sidebar Menu -->
+          <nav class="mt-2">
+            <ul class="nav nav-pills nav-sidebar flex-column"  data-widget="treeview" role="menu" data-accordion="false">
+              <li class="nav-item has-treeview">
+                <a href="" class="nav-link">
+                  <i class="nav-icon fas fa-chart-pie" style="color:greenyellow"></i>
+                  <p style="color:white;font-weight: 600;font-size: 16px;">
+                    Admin Settings
+                    <i class="right fas fa-angle-left"></i>
+                  </p>
+                </a>
+                <ul class="nav nav-treeview">
+                 
+                    <li class="nav-item">
+                      <a href="#/adminsettings/Category" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                      <p style="color:white;font-weight: 400;font-size: 12px;">Category</p>
+                        </a>
+                    </li>
+                  
+                  <li class="nav-item">
+                    <a href="#/adminsettings/type" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                    <p style="color:white;font-weight: 400;font-size: 12px;">Baggage</p>
+                  </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#/adminsettings/items" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                    <p style="color:white;font-weight: 400;font-size: 12px;">Items</p>
+                  </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#/adminsettings/discount" class="nav-link">
+                    <i class="far fa-circle nav-icon"></i>
+                    <p style="color:white;font-weight: 400;font-size: 12px;">Discount</p>
+                      </a>
+                  </li>
+                  <ul class="nav nav-treeview">
+                    <li class="nav-item">
+                      <a href="#/adminsettings/StockInventory" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                      <p style="color:white;font-weight: 400;font-size: 12px;">Stock Reports</p>
+                        </a>
+                    </li>
+                  </ul>
+                  
+                  <li class="nav-item">
+                    <a href="#/adminsettings/create_logo" class="nav-link">
+                    <i class="far fa-circle nav-icon"></i>
+                    <p style="color:white;font-weight: 400;font-size: 12px;">Forum Details</p>
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#/adminsettings/user" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                      <p style="color:white;font-weight: 400;font-size: 12px;">Users</p>
+                    </a>
+                  </li>
+                  <!-- <li class="nav-item">
+                    <a href="#/adminsettings/unbuilditems" class="nav-link">
+                      <i class="far fa-circle nav-icon"></i>
+                      <p style="color:white;font-weight: 400;" >UnBuildItems</p>
+                    </a>
+                  </li> -->
+                  <!-- <li class="nav-item">
+                      <a href="#/adminsettings/transaction_Billdesk" class="nav-link">
+                        <i class="far fa-circle nav-icon"></i>
+                        <p style="color:white;font-weight: 400;">Transactions</p>
+                      </a>
+                    </li> -->
+            
+				
+                </ul>
+                  
+               
+                  <li class="nav-item">
+                      <a href="#/adminsettings/stock" class="nav-link">
+                      <i class="fa fa-table" aria-hidden="true" style="color: #e9091e;"></i>
+                      <p style="color:white;font-weight: 400;font-size: 14px;">Stock Entry</p>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#/adminsettings/create_order" class="nav-link">
+                          <i class="fa fa-list" aria-hidden="true" style="color: black;"></i>
+                        <p style="color:white;font-weight: 400;font-size: 14px;">Create Order</p>
+                      </a>
+                      </li>
+                      <li class="nav-item">
+                          <a href="#/adminsettings/transaction_Billdesk" class="nav-link">
+                            <i class="fa fa-credit-card" aria-hidden="true" style="color: blue;"></i>
+                            <p style="color:white;font-weight: 400;font-size: 14px;">Transactions</p>
+                          </a>
+                        </li>
+                  <li class="nav-item">
+                    <a href="#/adminsettings/pending_orders" class="nav-link">
+                      <i class="fa fa-credit-card" aria-hidden="true" style="color: orange;"></i>
+                      <p style="color:white;font-weight: 400;font-size: 14px;">Pending Orders</p>
+                    </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#/adminsettings/unbuilditems" class="nav-link">
+                      <i class="far fa-credit-card " aria-hidden="true" style="color: orange;"></i>
+                      <p style="color:white;font-weight: 400;font-size: 14px;" >Unused cart</p>
+                    </a>
+                  </li>
+                  
+              <li class="nav-header" style="color:white;font-weight: 600;">Reports</li>
+              <li class="nav-item">
+                <a href="#/reports/sales_reports" class="nav-link">
+                  <i class="nav-icon far fa-calendar-alt" style="color:aqua"></i>
+                  <p style="color:white;font-weight: 400;font-size: 14px;">
+                    Sales Reports
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="#/reports/salesreports_by_salesman" class="nav-link">
+                  <i class="nav-icon far fa-calendar-alt" style="color:darkmagenta"></i>
+                  <p style="color:white;font-weight: 400;font-size: 14px;">
+                    Sales Reports By Sales Man
+                  </p>
+                </a>
+              </li>
+              <li class="nav-item">
+                  <a href="#/stock_reports" class="nav-link">
+                    <i class="nav-icon far fa-calendar-alt" style="color:yellow"></i>
+                    <p style="color:white;font-weight: 400;font-size: 14px;">
+                      Stock Reports
+                    </p>
+                  </a>
+                </li>
+                </ul>
+
+
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <!-- </div> -->
+<div class="content-wrapper">
+        <div class="content-header">
+          <div class="container-fluid">
+          </div>
+        </div>
+        <section class="content">
+        <div class="container-fluid" >
+          <div ui-view="" autoscroll="false"></div>
+        </section>
+      </div>
+      <footer class="main-footer">
+        <strong>Copyright &copy; 2020-2024 <a href="http://adminlte.io">Applots Software PVT.Ltd</a>.</strong>
+        All rights reserved.
+        <div class="float-right d-none d-sm-inline-block">
+          <b>Version</b> 3.0.5
+        </div>
+      </footer>
+
+      <aside class="control-sidebar control-sidebar-dark">
+      </aside>
+    </div>
+	<!-- <main>	
+			<div class="container-fluid" style="height:1300px;margin-top:60px;">
+		<div ui-view="" autoscroll="false"></div>
+		</div>
+</main> -->
+		
+	</body>
+</html>
+
+
+<!------------------------Bill desk----------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+</style>
